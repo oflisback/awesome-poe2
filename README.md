@@ -47,6 +47,7 @@ Inspired by [sindresorhus/awesome](https://github.com/sindresorhus/awesome).
 - <img src="https://maxroll.gg/favicon.ico" width="16" height="16"> [Maxroll Campaign Guide](https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide) – Detailed campaign walkthrough with tips and rewards.
 - 🌐 [Act 1 Speedrun Guide by GuyThatDies](https://mobalytics.gg/poe-2/guides/act-1-guide-guythatdies) – Speedrunning tips and routing for Act 1.
 - 🌐 [Misoxshiru's Hollow Palm Monk Leveling](https://mobalytics.gg/poe-2/builds/misoxshiru-hollow-palm-monk-league-starter) – Build-specific but very detailed campaign speedrun route and tips.
+- 🌐 [Poison Pathfinder by Path of Evening](https://poeatlasplanner.com/poe2/builds/poison-pathfinder) – Ranger leveling guide with gem swaps and a passive tree for each stage.
 
 ---
 
