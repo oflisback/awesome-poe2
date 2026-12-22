@@ -62,6 +62,7 @@ Inspired by [sindresorhus/awesome](https://github.com/sindresorhus/awesome).
 - 🌐 [PoE Ninja](https://poe.ninja/poe2/economy) – Economy overview and price tracker.
 - <img src="https://poe2scout.com/favicon.ico" width="16" height="16"> [PoE 2 Scout](https://poe2scout.com/) – Tool to track market prices.
 - 🌐 [Divine Tendies](https://divinetendies.com) – Hourly Currency Exchange flip scanner with gold fees baked in and step-by-step playbooks.
+- 🌐 [PoE2 Farming Strategies](https://d2hustlers.com/poe2/farming) – 1.0 farming strategies with a finder by budget and build, and a source for every earnings figure.
 
 ---
 
