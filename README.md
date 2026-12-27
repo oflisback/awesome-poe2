@@ -37,6 +37,7 @@ Inspired by [sindresorhus/awesome](https://github.com/sindresorhus/awesome).
 - <img src="https://poe2filter.com/favicon.ico" width="16" height="16"> [PoE 2 Filter](https://poe2filter.com/) – Custom loot filter generator.
 - <img src="https://github.com/favicon.ico" width="16" height="16"> [Exiled exchange 2](https://github.com/Kvan7/Exiled-Exchange-2) - In game overlay display of item prices.
 - <img src="https://poe2.re/favicon.ico" width="16" height="16"> [Vendor Regex](https://poe2.re/) – Regex creator for efficiently using the vendor search field.
+- <img src="https://github.com/favicon.ico" width="16" height="16"> [Tablet Farming Helper](https://github.com/xtheredshirtx/poe2-tablet-farming-helper) – Windows app for tablet farming, in-game price checks and loot filter editing.
 
 
 ---
